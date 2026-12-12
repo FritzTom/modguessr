@@ -1,0 +1,10 @@
+Copyright 2026 Fritz_Tom
+This work is marked CC0 1.0 Universal. To view a copy of this mark, visit https://creativecommons.org/publicdomain/zero/1.0/
+
+This is the privacy policy for modguessr (the service).
+
+The service collects some data in order to operate.
+
+The data collected is either directly provided by you or given to us through Discord, see the Discord developer documentation available at https://discord.com/developers/docs for details.
+
+If you would like for the service to not collect any more data from you cease usage of the service.
